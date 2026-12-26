@@ -124,7 +124,21 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 
 Every mod is a folder in `mods`, next to the game, and you turn them on under Mods in Options. A mod can replace textures and files from the game, change how strong things are, and make things happen when something else does, like giving everyone gil when a boss dies. How to make one is in `mods/READ ME.txt`, you don't need to be able to program.
 
-Online everybody needs the same mods. If you don't have them it tells you, instead of just breaking.
+Nine of them come with the game, and they are all off until you turn them on:
+
+- **Hard Mode**: monsters take more to beat and hit a lot harder.
+- **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
+- **Giant Monsters**: or tiny ones, if you change the number in it.
+- **Big Heads**: for everybody, monsters too.
+- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so the maps that are already full only get a few more or none.
+- **Night Mode**: dungeons are dark, and everybody carries their own light.
+- **Color Clans**: every tribe wears its own color.
+- **Clean GBA**: the GBA screens without the jagged edges.
+- **Skins**: look like the people you meet on the way. There are 18 of them, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe. You unlock them by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met. Hold L and R together in your village or on the world map to pick one, and you wear it from the next map on. It only changes how you look, not your stats or weapons. The small face next to your hearts and the character screens still show your own look.
+
+They are just text files, so open one, change a number and see what happens.
+
+Online everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Mode, Color Clans and Clean GBA you can turn on just for yourself.
 
 ## What doesn't work yet
 
