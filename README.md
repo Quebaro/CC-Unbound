@@ -1,8 +1,33 @@
-# Crystal Chronicles: Unbound
+<p align="center">
+<a href="https://github.com/Quebaro/CC-Unbound/releases/latest"><img src="pictures/banner.jpg" alt="Crystal Chronicles: Unbound" width="100%"></a>
+</p>
+
+<p align="center"><b>The GameCube game on PC, with online play and without needing four GBAs.</b></p>
+
+<p align="center">
+<a href="https://github.com/Quebaro/CC-Unbound/releases/latest"><img src="pictures/download.png" alt="Download the newest version" width="360"></a>
+</p>
+
+<p align="center">
+<a href="#how-to-start">How to start</a> &nbsp;·&nbsp; <a href="#the-modes">Modes</a> &nbsp;·&nbsp; <a href="#playing-online">Online</a> &nbsp;·&nbsp; <a href="#how-it-looks">How it looks</a> &nbsp;·&nbsp; <a href="#mods">Mods</a> &nbsp;·&nbsp; <a href="#controls-and-options">Controls</a> &nbsp;·&nbsp; <a href="#what-doesnt-work-yet">What doesn't work yet</a>
+</p>
 
 So this is Final Fantasy Crystal Chronicles from the GameCube, running on PC as its own program. It's not an emulator with the game inside it. The game's own code has been rebuilt for Windows, and then we added the things this game always needed. Mainly online play, and not having to own four GBAs and four cables to play it with your friends.
 
 You need your own disc image of the game. We don't supply the game or any of its files, and nothing from the disc is in the download.
+
+## The short version
+
+- **Built in GBAs**, so nobody needs a GBA and a cable anymore.
+- **Online with a code.** Copy it, send it to your friends and that's it. You don't need an Epic account.
+- **Three modes.** The game as it was, one without the chalice, and one where everyone can be on different maps.
+- **Widescreen, up to 8K and 30, 60 or 120 pictures a second.** It holds 120 at 8K on my RTX 3060 Ti in the places I measured, so if your card is weaker just pick a lower resolution.
+- **Short loading.** Going between places takes about 2 to 3 seconds on my PC, and most of that is the game's own fades.
+- **Bigger textures** made from your own disc, or your own texture pack.
+- **Mods**, with ten of them already in there. One of them is thirteen harder dungeons and a tower for after the final boss.
+- **It updates itself.** You just press "Update".
+
+What changed in each version is under [Releases](https://github.com/Quebaro/CC-Unbound/releases).
 
 ## What you need
 
@@ -23,17 +48,29 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 
 ## The modes
 
+<img src="pictures/original.jpg" alt="Original" width="100%">
+
 **Original** is the game as it is. You can play it alone, with up to four people at the same PC, or online.
+
+<img src="pictures/chaliceless.jpg" alt="Chaliceless" width="100%">
 
 **Chaliceless** is without the chalice, so you don't have to worry about staying inside the circle. You can play it alone or online. Alone Mog still comes with you, he just doesn't have anything to carry. Online everybody sees their own character on their own screen, and when you need to get through a miasma wall the host has the ring.
 
+<img src="pictures/unbound.jpg" alt="Unbound" width="100%">
+
 **Unbound** is the big one, and it's online only since alone it would be the same thing as Chaliceless. It's also without the chalice, but here everyone can be on different maps at the same time if they want to. You can go do your own thing and then come to where the others are, even if they are midway through something. If they're in a boss fight you come in at the start of the map, it doesn't teleport you into the fight. Each player gets their own ring for the miasma walls. And if a boss is beaten while you're somewhere else you still get your mail. You open it on your GBA whenever you want to and take the reward. You always see on screen where the others are, also on the world map, and you only see the picture and hearts of those who are on the same map as you.
+
+<img src="pictures/unbound-four.jpg" alt="Four players on four different maps in Unbound" width="100%">
+
+<p align="center"><i>One game in Unbound with everybody on their own map. You only see your own screen when you play, I put all four together here. All four ran on my PC, so it's not from a real online game between people.</i></p>
 
 If somebody's game gets out of step with the others, it gets put right on its own and you keep playing. They might see things jump for a moment, but nobody has to restart.
 
 Only play online with people you trust though. In Unbound the PCs have to copy the running game from each other, and in the other two modes the host sends you theirs if you get out of step. If you don't want that last part, set repair=0 in settings.ini. Then you can still play, but nothing gets put right in Original and Chaliceless.
 
 ## The GBAs
+
+<img src="pictures/gba.jpg" alt="The built in GBAs below the game" width="100%">
 
 The original needed a real GBA for every player, and that's probably the reason most people never got to play this properly. Here they're built in. They show up below the game and never cover the game screen. At the same PC you see everyone's GBA, online you only see your own.
 
@@ -51,7 +88,18 @@ It uses Epic Online Services, and you don't need an Epic account for it. You pla
 
 It's streamer friendly as well. IP addresses are never shown anywhere in the game, and the code stays hidden until you press "Show code". Whoever has the code can join, so don't show that one on stream.
 
-## Everything else we added
+## How it looks
+
+<img src="pictures/compare.jpg" alt="The same spot at the resolution of the GameCube and in 8K with bigger textures" width="100%">
+
+<p align="center"><i>Left is the resolution of the GameCube, right is 8K with bigger textures.</i></p>
+
+Both are the exact same moment in River Belle Path, and the bigger textures are made from my own disc. Everything is up to you though, so you can also play it exactly like it was.
+
+<img src="pictures/boss.jpg" alt="A boss fight" width="100%">
+
+<details>
+<summary><b>Everything else we added</b></summary>
 
 - Widescreen that really shows more of the game at the sides instead of stretching it. Enemies spawn properly for it too, so they don't pop in like you're playing in 4:3.
 - Resolution up to 8K. It doesn't change the size of the window, it just draws the game a lot sharper. The textures are still the original ones, unless you make them bigger or put in a texture pack.
@@ -67,7 +115,64 @@ It's streamer friendly as well. IP addresses are never shown anywhere in the gam
 - Mods.
 - The black bars are filled with borders that fit the game.
 
-## Controls
+</details>
+
+## Changing how the game plays
+
+These are under "Gameplay" in Options. Everything is off from the start, so if you just want the game as it was you don't have to do anything. Online it's the host's choice that counts for everybody.
+
+<details>
+<summary><b>Show what you can change</b></summary>
+
+- **Artifact copies.** If someone takes the artifact you wanted after a boss, it's still there for you. So no more fighting over them.
+- **Shared storage.** A chest for the whole caravan where you can put items and gil for each other. Press L and R together on your GBA, in Tipa or on the world map. In Unbound it only works in Tipa.
+- **Mog helps.** If you're less than four in Original, Mog carries the chalice like he does in single player, so nobody has to be the one who's stuck with it. L and R together calls him.
+- **Enemies by players.** Enemies get tougher the more you are, and only the players who are actually on that map count. So in Unbound it changes when somebody comes or leaves.
+- **New Game+.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
+- **Randomizer.** Other things in the chests, and if you want to other artifacts after bosses and other elements in the miasma streams. You can always get through the streams, it never locks you out. Magicite stays where it is since you need it for some doors.
+- **Seed.** The code that decides what the randomizer does. Same seed, same game, so you can send it to a friend and get exactly the same thing.
+
+</details>
+
+## Mods
+
+Every mod is a folder in `mods`, next to the game, and you turn them on under Mods in Options. A mod can replace textures and files from the game, change how strong things are, and make things happen when something else does, like giving everyone gil when a boss dies. How to make one is in `mods/READ ME.txt`, you don't need to be able to program.
+
+Ten of them come with the game, and they are all off until you turn them on.
+
+<img src="pictures/endgame.jpg" alt="Endgame Dungeons" width="100%">
+
+**Endgame Dungeons**: for when you've beaten the final boss. So the remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc. It's the same maps and bosses in other colors, the land too, with more enemies that take more and hit harder. Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire. The bosses give new weapons, armor and materials. When you've beaten all thirteen you can go into The Tower, where you play all of them again in a row without a stop, with other monsters in them. Hold L and R together in your village or on the world map to turn them on. New Game+ is in the same list, so you can start over before the dungeons, before the tower or after it, and what you've opened stays open.
+
+| Falling Leaves Path | Rainy Ruins |
+|:---:|:---:|
+| <img src="pictures/leaves.jpg" alt="Falling Leaves Path" width="100%"> | <img src="pictures/rain.jpg" alt="Rainy Ruins" width="100%"> |
+| **Frozen Sluice** | **Moonlit Desert** |
+| <img src="pictures/frozen.jpg" alt="Frozen Sluice" width="100%"> | <img src="pictures/desert.jpg" alt="Moonlit Desert" width="100%"> |
+
+<details>
+<summary><b>The other nine</b></summary>
+
+- **Hard Mode**: monsters take more to beat and hit a lot harder.
+- **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
+- **Giant Monsters**: or tiny ones, if you change the number in it.
+- **Big Heads**: for everybody, monsters too.
+- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
+- **Night Mode**: dungeons are dark, and everybody carries their own light.
+- **Color Clans**: every tribe wears its own color.
+- **Clean GBA**: the GBA screens without the jagged edges.
+- **Skins**: look like the people you meet on the way. There are 18 of them, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe. You unlock them by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met. Hold L and R together in your village or on the world map to pick one, and you wear it from the next map on. It only changes how you look, not your stats or weapons. The small face next to your hearts and the character screens still show your own look.
+
+</details>
+
+They are just text files, so open one, change a number and see what happens.
+
+Online everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Mode, Color Clans and Clean GBA you can turn on just for yourself.
+
+## Controls and options
+
+<details>
+<summary><b>Controls</b></summary>
 
 | Game | Keyboard | Controller |
 |---|---|---|
@@ -96,7 +201,10 @@ With the GBAs you play on GBA buttons instead:
 - **F5** switches between widescreen and 4:3, just not online.
 - **F11** is full screen.
 
-## Options
+</details>
+
+<details>
+<summary><b>Options</b></summary>
 
 There is an "Options" button on the first page of the start screen. That's where you find the volumes, the spell keys, 60 and 120 pictures a second, HD textures and so on. It remembers what you picked.
 
@@ -108,38 +216,7 @@ There is an "Options" button on the first page of the start screen. That's where
 
 If you want the bigger textures but don't like how smooth the text gets, pick "On, text as it was". Then the world and the characters are upscaled and the letters look exactly like they do on the disc. However text that is really a picture, like "New Game" on the title screen, still gets upscaled.
 
-## Changing how the game plays
-
-These are under "Gameplay" in Options. Everything is off from the start, so if you just want the game as it was you don't have to do anything. Online it's the host's choice that counts for everybody.
-
-- **Artifact copies.** If someone takes the artifact you wanted after a boss, it's still there for you. So no more fighting over them.
-- **Shared storage.** A chest for the whole caravan where you can put items and gil for each other. Press L and R together on your GBA, in Tipa or on the world map. In Unbound it only works in Tipa.
-- **Mog helps.** If you're less than four in Original, Mog carries the chalice like he does in single player, so nobody has to be the one who's stuck with it. L and R together calls him.
-- **Enemies by players.** Enemies get tougher the more you are, and only the players who are actually on that map count. So in Unbound it changes when somebody comes or leaves.
-- **New Game+.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
-- **Randomizer.** Other things in the chests, and if you want to other artifacts after bosses and other elements in the miasma streams. You can always get through the streams, it never locks you out. Magicite stays where it is since you need it for some doors.
-- **Seed.** The code that decides what the randomizer does. Same seed, same game, so you can send it to a friend and get exactly the same thing.
-
-## Mods
-
-Every mod is a folder in `mods`, next to the game, and you turn them on under Mods in Options. A mod can replace textures and files from the game, change how strong things are, and make things happen when something else does, like giving everyone gil when a boss dies. How to make one is in `mods/READ ME.txt`, you don't need to be able to program.
-
-Ten of them come with the game, and they are all off until you turn them on:
-
-- **Hard Mode**: monsters take more to beat and hit a lot harder.
-- **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
-- **Giant Monsters**: or tiny ones, if you change the number in it.
-- **Big Heads**: for everybody, monsters too.
-- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
-- **Night Mode**: dungeons are dark, and everybody carries their own light.
-- **Color Clans**: every tribe wears its own color.
-- **Clean GBA**: the GBA screens without the jagged edges.
-- **Skins**: look like the people you meet on the way. There are 18 of them, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe. You unlock them by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met. Hold L and R together in your village or on the world map to pick one, and you wear it from the next map on. It only changes how you look, not your stats or weapons. The small face next to your hearts and the character screens still show your own look.
-- **Endgame Dungeons**: for when you've beaten the final boss. So the remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc. It's the same maps and bosses in other colors, the land too, with more enemies that take more and hit harder. Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire. The bosses give new weapons, armor and materials. When you've beaten all thirteen you can go into The Tower, where you play all of them again in a row without a stop, with other monsters in them. Hold L and R together in your village or on the world map to turn them on. New Game+ is in the same list, so you can start over before the dungeons, before the tower or after it, and what you've opened stays open.
-
-They are just text files, so open one, change a number and see what happens.
-
-Online everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Mode, Color Clans and Clean GBA you can turn on just for yourself.
+</details>
 
 ## What doesn't work yet
 
