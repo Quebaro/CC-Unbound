@@ -106,6 +106,8 @@ There is an "Options" button on the first page of the start screen. That's where
 
 **HD textures** shows those, or a texture pack if you have one. Whatever you put in `textures` yourself always wins over the ones the game made, so you can replace them one at a time. I don't have a pack to give you, however packs that use the usual names (they start with `tex1_`) should work, both PNG and DDS. Make a folder called `textures` next to the game, put the pack in there and turn it on. If you want to make your own pack, turn on "Save the originals" under Mods and play for a bit. Every texture you come across ends up in `textures/originals` with the right name. Then you just replace the ones you want and put them in `textures`.
 
+If you want the bigger textures but don't like how smooth the text gets, pick "On, text as it was". Then the world and the characters are upscaled and the letters look exactly like they do on the disc. However text that is really a picture, like "New Game" on the title screen, still gets upscaled.
+
 ## Changing how the game plays
 
 These are under "Gameplay" in Options. Everything is off from the start, so if you just want the game as it was you don't have to do anything. Online it's the host's choice that counts for everybody.
