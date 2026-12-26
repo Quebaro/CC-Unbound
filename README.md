@@ -27,7 +27,7 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 
 **Chaliceless** is without the chalice, so you don't have to worry about staying inside the circle. You can play it alone or online. Alone Mog still comes with you, he just doesn't have anything to carry. Online everybody sees their own character on their own screen, and when you need to get through a miasma wall the host has the ring.
 
-**Unbound** is the big one, and it's online only since alone it would be the same thing as Chaliceless. It's also without the chalice, but here everyone can be on different maps at the same time if they want to. You can go do your own thing and then come to where the others are, even if they are midway through something. If they're in a boss fight you come in at the start of the map, it doesn't teleport you into the fight. Each player gets their own ring for the miasma walls. And if a boss is beaten while you're somewhere else you still get your mail. You open it on your GBA whenever you want to and take the reward.
+**Unbound** is the big one, and it's online only since alone it would be the same thing as Chaliceless. It's also without the chalice, but here everyone can be on different maps at the same time if they want to. You can go do your own thing and then come to where the others are, even if they are midway through something. If they're in a boss fight you come in at the start of the map, it doesn't teleport you into the fight. Each player gets their own ring for the miasma walls. And if a boss is beaten while you're somewhere else you still get your mail. You open it on your GBA whenever you want to and take the reward. You always see on screen where the others are, also on the world map, and you only see the picture and hearts of those who are on the same map as you.
 
 If somebody's game gets out of step with the others, it gets put right on its own and you keep playing. They might see things jump for a moment, but nobody has to restart.
 
@@ -124,17 +124,18 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 
 Every mod is a folder in `mods`, next to the game, and you turn them on under Mods in Options. A mod can replace textures and files from the game, change how strong things are, and make things happen when something else does, like giving everyone gil when a boss dies. How to make one is in `mods/READ ME.txt`, you don't need to be able to program.
 
-Nine of them come with the game, and they are all off until you turn them on:
+Ten of them come with the game, and they are all off until you turn them on:
 
 - **Hard Mode**: monsters take more to beat and hit a lot harder.
 - **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
 - **Giant Monsters**: or tiny ones, if you change the number in it.
 - **Big Heads**: for everybody, monsters too.
-- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so the maps that are already full only get a few more or none.
+- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
 - **Night Mode**: dungeons are dark, and everybody carries their own light.
 - **Color Clans**: every tribe wears its own color.
 - **Clean GBA**: the GBA screens without the jagged edges.
 - **Skins**: look like the people you meet on the way. There are 18 of them, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe. You unlock them by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met. Hold L and R together in your village or on the world map to pick one, and you wear it from the next map on. It only changes how you look, not your stats or weapons. The small face next to your hearts and the character screens still show your own look.
+- **Endgame Dungeons**: for when you've beaten the final boss. So the remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc. It's the same maps and bosses in other colors, the land too, with more enemies that take more and hit harder. Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire. The bosses give new weapons, armor and materials. When you've beaten all thirteen you can go into The Tower, where you play all of them again in a row without a stop, with other monsters in them. Hold L and R together in your village or on the world map to turn them on. New Game+ is in the same list, so you can start over before the dungeons, before the tower or after it, and what you've opened stays open.
 
 They are just text files, so open one, change a number and see what happens.
 
@@ -146,6 +147,7 @@ I'd rather just tell you than have you find out yourself.
 
 - Every dungeon and boss has been played by a test player that I built for it, and they all work. However that one cheats a bit, so obviously it's not the same as real people playing the whole game from start to end, and nobody has done that yet.
 - Online has been tested a lot with several copies on one PC, but not between two PCs over the internet yet.
+- The Endgame Dungeons have only been played by the test player, so how hard they are is my best guess. The remaster's own models, maps and gear looks aren't on your disc, so the new gear looks like gear from the original.
 - New Game+ and the randomizer have only been played by the test player and not all the way through, so there might be something odd in there.
 - 60 pictures a second needs a bit more from your PC. If it gets uneven, turn it off.
 - Saves from a real GameCube or an emulator haven't been tried, so keep a backup if you do.
