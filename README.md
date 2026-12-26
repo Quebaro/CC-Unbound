@@ -15,7 +15,7 @@ You need your own disc image of the game. We don't supply the game or any of its
 
 1. Download `FFCC-Unbound-Setup.exe` from [Releases](https://github.com/Quebaro/CC-Unbound/releases/latest) and run it. It doesn't need admin rights. Windows might warn you since it doesn't know the program yet. Then you press "More info" and "Run anyway".
 2. Open the game from the Start menu or the desktop. There is no separate launcher, it's all built right into the game.
-3. Choose your disc image.
+3. Choose your disc image. You only do that once. It asks again if the game can't find it, like if you move or delete it.
 4. Pick your mode, how many players, resolution, widescreen or not, GBAs on or not and so on.
 5. Press Start. It remembers what you picked for next time.
 
