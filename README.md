@@ -62,7 +62,7 @@ It's streamer friendly as well. IP addresses are never shown anywhere in the gam
 - Volume for music, sounds and voices, so you can turn down just the one that annoys you. The + and - keys change the whole volume while you play.
 - Spell keys. So instead of scrolling through your whole command list in the middle of a fight, you pick a place in it directly with 1 to 8 on the keyboard or the right stick.
 - HD texture packs. More about that below.
-- 60 pictures a second instead of 30, so everything moves a lot smoother. The game itself still runs at the same speed as always, so nothing gets faster or easier.
+- 60 or 120 pictures a second instead of 30, so everything moves a lot smoother. The game itself still runs at the same speed as always, so nothing gets faster or easier. You need a screen that can do 120 to see any difference between 60 and 120.
 - Things that change how the game plays, like a shared storage, New Game+ and a randomizer. They're all off until you turn them on. More about those below too.
 - Mods.
 - The black bars are filled with borders that fit the game.
@@ -98,7 +98,7 @@ With the GBAs you play on GBA buttons instead:
 
 ## Options
 
-There is an "Options" button on the first page of the start screen. That's where you find the volumes, the spell keys, 60 pictures a second, HD textures and so on. It remembers what you picked.
+There is an "Options" button on the first page of the start screen. That's where you find the volumes, the spell keys, 60 and 120 pictures a second, HD textures and so on. It remembers what you picked.
 
 **Spell keys** has three choices. "Choose" jumps to that place in your command list, so then you use it with A like you always do. "Choose and use" does it right away as well. And if you don't want it at all you just turn it off.
 
@@ -149,7 +149,7 @@ I'd rather just tell you than have you find out yourself.
 - Online has been tested a lot with several copies on one PC, but not between two PCs over the internet yet.
 - The Endgame Dungeons have only been played by the test player, so how hard they are is my best guess. The remaster's own models, maps and gear looks aren't on your disc, so the new gear looks like gear from the original.
 - New Game+ and the randomizer have only been played by the test player and not all the way through, so there might be something odd in there.
-- 60 pictures a second needs a bit more from your PC. If it gets uneven, turn it off.
+- 60 pictures a second needs a bit more from your PC, and 120 a bit more than that. If your PC can't keep up with 120 somewhere it goes down to 60 by itself until it can. If it still gets uneven, turn it off.
 - Saves from a real GameCube or an emulator haven't been tried, so keep a backup if you do.
 
 ## Updates and saves
