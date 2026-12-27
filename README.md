@@ -42,7 +42,7 @@ What changed in each version is under [Releases](https://github.com/Quebaro/CC-U
 2. Open the game from the Start menu or the desktop. There is no separate launcher, it's all built right into the game.
 3. Choose your disc image. You only do that once. It only asks again if the game can't find it, like if you move or delete it.
 4. Pick your mode, how many players, resolution, widescreen or not, GBAs on or not and so on. The rest is under "Options".
-5. Press Start. It remembers what you picked for next time.
+5. Press Start and pick a new game or one of your saves. You're then right in it, the game doesn't ask you about singleplayer or multiplayer and loading a second time. It remembers what you picked for next time.
 
 The start screen uses the actual GBA menu textures from the game, and it reads those from your disc too. So before you've chosen a disc it looks a bit plainer.
 
@@ -84,14 +84,21 @@ You can't play with others without the GBAs ticked on the start screen, since th
 ## Playing online
 
 1. Everybody needs the same version of the game, and everybody needs their own disc image.
-2. The host picks a mode and presses "Host a game". For Original you also set Players to "Online".
+2. The host picks a mode, then which save to play or a new game, and presses "Host a game". For Original you also set Players to "Online".
 3. The host presses "Copy code" and sends it to the others.
 4. The others paste it with Ctrl+V and press "Join a game". They get whatever mode the host picked.
-5. When everyone is in the list the host starts the game.
+5. The host starts the game. You don't have to wait for everyone, people can join later too.
 
-Nobody new can join after the game has started, so make sure everyone is in first. You play on the host's saves and everybody keeps a copy.
+**You all have the same save.** When you play online the save is yours together, so whenever somebody saves it's updated for everyone who's there. That means it doesn't have to be the same person hosting every time. Whoever starts next time just picks that save in the list and hosts it. Your own singleplayer saves are kept apart from this and never touched. If you play on with a shared save while the others play it too, you both keep your version, so nothing gets overwritten.
 
-**If you drop out** or your game crashes you can come back into the same game. Start it again, use the same name and the same code and press "Join a game". The game remembers the last code you used, and the host can press F6 to copy it again. The others keep playing while you get back in, and your character is as it was when you left. It has to be the host's game that's still running though, so if the host leaves it's over.
+**You can join and leave whenever you want.** If the game is already running you use the same code and press "Join a game". Then you pick a character on your GBA, or make a new one. Everybody gets to see "X has joined" on their screen.
+
+- In Original and Chaliceless you stand next to the others right away if they're in a town. If they're in a dungeon you come in at the next part of it.
+- In Unbound you start in the home town and then make your way to where the others are. If you go to a map somebody is already on, you come in at the start of it.
+
+If somebody leaves, the others just keep playing.
+
+**If your game crashes** you can come back the same way. Use the same name and the same code and your character is as it was when you left. The game remembers the last code you used, and the host can press F6 to copy it again. It has to be the host's game that's still running though. If the host leaves, everyone else can keep playing on their own, and next time one of you hosts the save again.
 
 **Connection** can be Online or LAN. Online uses Epic Online Services, and you don't need an Epic account for it. LAN is for when you're all on the same network. It works the same way, but there the host copies an address instead of a code.
 
