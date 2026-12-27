@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="#how-to-start">How to start</a> &nbsp;·&nbsp; <a href="#the-modes">Modes</a> &nbsp;·&nbsp; <a href="#playing-online">Online</a> &nbsp;·&nbsp; <a href="#how-it-looks">How it looks</a> &nbsp;·&nbsp; <a href="#mods">Mods</a> &nbsp;·&nbsp; <a href="#controls-and-options">Controls</a> &nbsp;·&nbsp; <a href="#known-issues">Known issues</a> &nbsp;·&nbsp; <a href="#what-hasnt-been-tested-yet">What hasn't been tested yet</a>
+<a href="#how-to-start">How to start</a> &nbsp;·&nbsp; <a href="#the-modes">Modes</a> &nbsp;·&nbsp; <a href="#playing-online">Online</a> &nbsp;·&nbsp; <a href="#how-it-looks">How it looks</a> &nbsp;·&nbsp; <a href="#mods">Mods</a> &nbsp;·&nbsp; <a href="#controls-and-options">Controls</a> &nbsp;·&nbsp; <a href="#what-hasnt-been-tested-yet">What hasn't been tested yet</a>
 </p>
 
 So this is Final Fantasy Crystal Chronicles from the GameCube, running on PC as its own program. It's not an emulator with the game inside it. The game's own code has been rebuilt for Windows, and then I added the things this game always needed. Mainly online play, and not having to own four GBAs and four cables to play it with your friends.
@@ -162,7 +162,7 @@ Ten of them come with the game, and they are all off until you turn them on.
 - It's the same maps and bosses in other colors, the land too, with more enemies that take more and hit harder.
 - Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire.
 - The bosses give new weapons, armor and materials.
-- When you've beaten all thirteen you can go into **The Tower**, where you play all of them again in a row without a stop, with other monsters in them.
+- When you've beaten all thirteen you can go into **The Tower**, where you play all of them again in a row without a stop, with other monsters in them. It's very long, so the game warns you before you go in. You can leave, but then you have to start over from the first dungeon the next time, and it's the same if you lose.
 - Hold L and R together in your village or on the world map to turn them on. New Game+ is in the same list, so you can start over before the dungeons, before the tower or after it. What you've opened stays open.
 
 | Falling Leaves Path | Rainy Ruins |
@@ -243,10 +243,6 @@ There is an "Options" button on the first page of the start screen. That's where
 **Making your own pack:** turn on "Save the originals" under Mods and play for a bit. Every texture you come across ends up in `textures/originals` with the right name. Then you just change the ones you want and put them in `textures`.
 
 </details>
-
-## Known issues
-
-- **The shine on metal looks blue**, and it probably shouldn't. It's only how it looks, so it doesn't change anything in how the game plays.
 
 ## What hasn't been tested yet
 
