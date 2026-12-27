@@ -56,7 +56,7 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 
 **Chaliceless** is without the chalice, so you don't have to worry about staying inside the circle. You can play it alone or online.
 
-Some bridges and gates only open when something stands on a plate in the ground, and alone you would normally put the chalice on it. So here you can drop something heavy from your bag on it instead, like magicite, metal, a barrel of something to drink or an artifact. An apple is too light obviously. What lies on the ground also stays there now instead of disappearing after a few minutes. There's room for about 20 things on a map though, so after that the oldest one goes. It's the same in Unbound.
+Some bridges and gates only open when something stands on a plate in the ground, and alone you would normally put the chalice on it. So here you can drop something heavy from your bag on it instead, like magicite, metal, a barrel of something to drink or an artifact. An apple is too light obviously. What lies on the ground also stays there now instead of disappearing after a few minutes. There's room for more than 100 things on a map, and only after that the oldest one goes. It's the same in Unbound.
 
 - Alone Mog still comes with you, he just doesn't have anything to carry.
 - Online everybody sees their own character on their own screen.
@@ -187,7 +187,7 @@ Twelve of them come with the game, and they are all off until you turn them on.
 
 <img src="pictures/endgame.jpg" alt="Endgame Dungeons" width="100%">
 
-**Endgame Dungeons** is for when you've beaten the final boss. The remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc.
+**Endgame Dungeons** is for when you've beaten the final boss. The remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc. They have about one and a half times the monsters. The Tower has as many as I can fit, which is almost 200 on the biggest maps, and the original could only do 64. There's always a safe area where you come in though, so you don't get jumped right away. The normal dungeons keep the monsters they always had.
 
 - It's the same maps and bosses in other colors, the land too, with more enemies that take more and hit harder.
 - Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire.
