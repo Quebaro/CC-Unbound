@@ -89,7 +89,9 @@ You can't play with others without the GBAs ticked on the start screen, since th
 4. The others paste it with Ctrl+V and press "Join a game". They get whatever mode the host picked.
 5. When everyone is in the list the host starts the game.
 
-Nobody can join after the game has started, so make sure everyone is in first. You play on the host's saves and everybody keeps a copy.
+Nobody new can join after the game has started, so make sure everyone is in first. You play on the host's saves and everybody keeps a copy.
+
+**If you drop out** or your game crashes you can come back into the same game. Start it again, use the same name and the same code and press "Join a game". The game remembers the last code you used, and the host can press F6 to copy it again. The others keep playing while you get back in, and your character is as it was when you left. It has to be the host's game that's still running though, so if the host leaves it's over.
 
 **Connection** can be Online or LAN. Online uses Epic Online Services, and you don't need an Epic account for it. LAN is for when you're all on the same network. It works the same way, but there the host copies an address instead of a code.
 
@@ -124,7 +126,8 @@ It holds 120 fps at 8K on my RTX 3060 Ti in the places I measured. If your card 
 
 **Everything else**
 
-- **Panels at the sides** that track your progress. Myrrh, which trees are ready, what element the chalice has, how long you've played and so on. No character stats, since you've got those on the GBA. They work with any number of players and online too, and you can turn them off.
+- **Panels at the sides** that track your progress. Myrrh, which trees are ready, what element the chalice has, how long you've played and so on. No character stats, since you've got those on the GBA. They work with any number of players and online too, and you can turn them off. The right one can also show which spells make which when you put them together, so you don't have to look it up. F7 switches between them.
+- **Stats at the blacksmith.** You see how strong the thing will be, how much better or worse that is than what you're wearing and what it does, before you pay for it.
 - **Skip the opening** of a new game with Start. It's super long and one of the major things people complain about with this game.
 - **Volume** for music, sounds and voices, so you can turn down just the one that annoys you. The + and - keys change the whole volume while you play.
 - **Spell keys.** So instead of scrolling through your whole command list in the middle of a fight, you pick a place in it directly with 1 to 8 on the keyboard or the right stick.
@@ -143,6 +146,8 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 - **Shared storage.** A chest for the whole caravan where you can put items and gil for each other. Press L and R together on your GBA, in Tipa or on the world map. In Unbound it only works in Tipa.
 - **Mog helps.** If you're less than four in Original, Mog carries the chalice like he does in single player, so nobody has to be the one who's stuck with it. Press L and R together to call him.
 - **Mog casts with you.** In the original Mog only casts along every now and then. With this on he joins every spell and focus attack you do, like another player would. So Fire becomes Firaga, he makes it Gravity if you aim at something that flies and Holy if it's a ghost, and your focus attacks get an element. If he has the chalice he puts it down, casts and then picks it up again. Works alone in Original and Chaliceless, and together with Mog helps if you're two or three.
+- **Keep magicite.** Normally the magicite you picked up is gone when you leave a dungeon. With this on you keep it.
+- **Food lasts.** What you eat makes you stronger for 5 minutes, but in the US and European versions that's gone as soon as a new map loads. In the Japanese version it carries over. So with this on it does here too.
 - **Enemies by players.** Enemies get tougher the more of you there are, and only the players who are actually on that map count. So in Unbound it changes when somebody comes or leaves.
 - **New Game+.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
 - **Randomizer.** Other things in the chests, and if you want to other artifacts after bosses and other elements in the miasma streams. You can always get through the streams, it never locks you out. Magicite stays where it is since you need it for some doors.
@@ -199,6 +204,8 @@ Ten of them come with the game, and they are all off until you turn them on.
 <details>
 <summary><b>Controls</b></summary>
 
+This is how it is from the start. You can change all of it under "Keys" and "Controller" in Options.
+
 | Game | Keyboard | Controller |
 |---|---|---|
 | Move | WASD | Left stick |
@@ -224,6 +231,8 @@ With the GBAs you play on GBA buttons instead:
 - **F1 to F4** choose which player the keyboard controls. Every controller you plug in is a player as well.
 - **Tab** changes the size of the GBAs. Without GBAs it makes room for the side panels instead, or takes them away again.
 - **F5** switches between widescreen and 4:3, just not online.
+- **F6** copies the code again if you're the host online, for somebody who dropped out.
+- **F7** switches the right panel between the myrrh trees and which spells make which.
 - **F11** is full screen. If you have an ultrawide and don't want the game to take all of it, set "Full screen" to 21:9, 16:9 or 4:3 on the start screen. Then the window itself only gets that big, in the middle of your screen.
 
 </details>
@@ -232,6 +241,8 @@ With the GBAs you play on GBA buttons instead:
 <summary><b>Options</b></summary>
 
 There is an "Options" button on the first page of the start screen. That's where you find the volumes, the spell keys, 60 and 120 fps, HD textures, the gameplay settings and the mods.
+
+**Dolphin save** takes a save you made in Dolphin and puts it on your memory card here. It reads both a single save (`.gci`) and a whole memory card (`.raw`). It has to be from the US version, and it never writes over a save you already have.
 
 **Spell keys** has three choices. "Choose" jumps to that place in your command list, so then you use it with A like you always do. "Choose and use" does it right away as well. And if you don't want it at all you just turn it off.
 
@@ -254,7 +265,8 @@ I'd rather just tell you than have you find out yourself.
 - **How hard the Endgame Dungeons are.** Only the test player has played them, so that's my best guess. The remaster's own models, maps and gear looks aren't on your disc either, so the new gear looks like gear from the original.
 - **New Game+ and the randomizer all the way through.** Only the test player has played them, so there might be something odd in there.
 - **Slower PCs.** 60 fps needs a bit more from your PC, and 120 a bit more than that. If it gets uneven, turn it down.
-- **Saves from a real GameCube or an emulator.** Keep a backup if you try one.
+- **Saves from a real GameCube or from Dolphin.** I've only tried it with saves I made myself, so keep a backup of yours.
+- **Coming back after you dropped out** over the internet. It works between copies on one PC.
 
 If something breaks, tell me under [Issues](https://github.com/Quebaro/CC-Unbound/issues) here on GitHub. Write what you were doing, which mode you played and if it was online, and add the `log.txt` that's next to the game. If it was online, the `log.txt` from the others helps too.
 
