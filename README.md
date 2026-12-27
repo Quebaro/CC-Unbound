@@ -24,7 +24,7 @@ You need your own disc image of the game. I don't supply the game or any of its 
 - **Widescreen, up to 8K and 30, 60 or 120 fps.**
 - **Bigger textures** made from your own disc, or your own texture pack.
 - **Short loading.** Going between places takes about 2 to 3 seconds on my PC, and most of that is the game's own fades.
-- **Mods**, with eleven of them already in there. One of them adds thirteen harder dungeons and a tower for after the final boss.
+- **Mods**, with twelve of them already in there. One of them adds thirteen harder dungeons and a tower for after the final boss.
 - **It updates itself.** You just press "Update".
 
 What changed in each version is under [Releases](https://github.com/Quebaro/CC-Unbound/releases).
@@ -55,6 +55,8 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 <img src="pictures/chaliceless.jpg" alt="Chaliceless" width="100%">
 
 **Chaliceless** is without the chalice, so you don't have to worry about staying inside the circle. You can play it alone or online.
+
+Some bridges and gates only open when something stands on a plate in the ground, and alone you would normally put the chalice on it. So here you can drop something heavy from your bag on it instead, like magicite, metal, a barrel of something to drink or an artifact. An apple is too light obviously. What lies on the ground also stays there now instead of disappearing after a few minutes. There's room for about 20 things on a map though, so after that the oldest one goes. It's the same in Unbound.
 
 - Alone Mog still comes with you, he just doesn't have anything to carry.
 - Online everybody sees their own character on their own screen.
@@ -181,7 +183,7 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 
 Every mod is a folder in `mods`, next to the game, and you turn them on under Mods in Options. A mod can replace textures and files from the game, change how strong things are, and make things happen when something else does, like giving everyone gil when a boss dies.
 
-Eleven of them come with the game, and they are all off until you turn them on.
+Twelve of them come with the game, and they are all off until you turn them on.
 
 <img src="pictures/endgame.jpg" alt="Endgame Dungeons" width="100%">
 
@@ -202,9 +204,10 @@ Eleven of them come with the game, and they are all off until you turn them on.
 | <img src="pictures/frozen.jpg" alt="Frozen Sluice" width="100%"> | <img src="pictures/desert.jpg" alt="Moonlit Desert" width="100%"> |
 
 <details>
-<summary><b>The other ten</b></summary>
+<summary><b>The other eleven</b></summary>
 
 - **Hard Mode**: monsters take more to beat and hit a lot harder.
+- **Cast Speed**: you choose how long you have to charge a spell. It goes from instant, so the ring is there right away, all the way to 3x slower if you want it harder. Instant makes the game a lot easier obviously, so that goes well with Hard Mode. You can do the same for focus attacks, but that one you change in the mod's rules.txt.
 - **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
 - **Giant Monsters**: or tiny ones, if you change the number in it.
 - **Big Heads**: for everybody, monsters too.
