@@ -12,9 +12,9 @@
 <a href="#how-to-start">How to start</a> &nbsp;·&nbsp; <a href="#the-modes">Modes</a> &nbsp;·&nbsp; <a href="#playing-online">Online</a> &nbsp;·&nbsp; <a href="#how-it-looks">How it looks</a> &nbsp;·&nbsp; <a href="#mods">Mods</a> &nbsp;·&nbsp; <a href="#controls-and-options">Controls</a> &nbsp;·&nbsp; <a href="#what-hasnt-been-tested-yet">What hasn't been tested yet</a>
 </p>
 
-So this is Final Fantasy Crystal Chronicles from the GameCube, running on PC as its own program. It's not an emulator with the game inside it. The game's own code has been rebuilt for Windows, and then we added the things this game always needed. Mainly online play, and not having to own four GBAs and four cables to play it with your friends.
+So this is Final Fantasy Crystal Chronicles from the GameCube, running on PC as its own program. It's not an emulator with the game inside it. The game's own code has been rebuilt for Windows, and then I added the things this game always needed. Mainly online play, and not having to own four GBAs and four cables to play it with your friends.
 
-You need your own disc image of the game. We don't supply the game or any of its files, and nothing from the disc is in the download.
+You need your own disc image of the game. I don't supply the game or any of its files, and nothing from the disc is in the download.
 
 ## The short version
 
@@ -112,7 +112,7 @@ Both are the exact same moment in River Belle Path, and the bigger textures are 
 It holds 120 fps at 8K on my RTX 3060 Ti in the places I measured. If your card is weaker just pick a lower resolution.
 
 <details>
-<summary><b>Everything we added to how it looks and plays</b></summary>
+<summary><b>Everything I added to how it looks and plays</b></summary>
 
 **Picture**
 
@@ -128,7 +128,7 @@ It holds 120 fps at 8K on my RTX 3060 Ti in the places I measured. If your card 
 - **Skip the opening** of a new game with Start. It's super long and one of the major things people complain about with this game.
 - **Volume** for music, sounds and voices, so you can turn down just the one that annoys you. The + and - keys change the whole volume while you play.
 - **Spell keys.** So instead of scrolling through your whole command list in the middle of a fight, you pick a place in it directly with 1 to 8 on the keyboard or the right stick.
-- **The opening film** plays if you leave the title screen alone for a minute and a half, just like on the GameCube. It looks like it does on the disc, since it's an old compressed film and it only looked worse when we tried to sharpen it. In widescreen it fills the whole screen without getting stretched, and Start skips it.
+- **The opening film** plays if you leave the title screen alone for a minute and a half, just like on the GameCube. It looks like it does on the disc, since it's an old compressed film and it only looked worse when I tried to sharpen it. In widescreen it fills the whole screen without getting stretched, and Start skips it.
 
 </details>
 
@@ -255,7 +255,7 @@ I'd rather just tell you than have you find out yourself.
 - **Slower PCs.** 60 fps needs a bit more from your PC, and 120 a bit more than that. If it gets uneven, turn it down.
 - **Saves from a real GameCube or an emulator.** Keep a backup if you try one.
 
-If something breaks there is a `log.txt` next to the game. Send that along when you tell us what happened.
+If something breaks there is a `log.txt` next to the game. Send that along when you tell me what happened.
 
 ## Updates and saves
 
