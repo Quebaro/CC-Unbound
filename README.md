@@ -19,8 +19,8 @@ You need your own disc image of the game. I don't supply the game or any of its 
 ## The short version
 
 - **Built in GBAs**, so nobody needs a GBA and a cable anymore.
-- **Up to four players**, at the same PC or online. For online you just send your friends a code.
-- **Three modes.** Original is the original game mode untouched, Chaliceless is without the chalice, and in Unbound everyone can be on different maps.
+- **Up to four players**, at the same PC or online, and up to eight in Unbound 8. For online you just send your friends a code.
+- **Four modes.** Original is the original game mode untouched, Chaliceless is without the chalice, in Unbound everyone can be on different maps, and Unbound 8 is the same thing with up to eight people.
 - **Widescreen, up to 8K and 30, 60 or 120 fps.**
 - **Bigger textures** made from your own disc, or your own texture pack.
 - **Short loading.** Going between places takes about 2 to 3 seconds on my PC, and most of that is the game's own fades.
@@ -72,6 +72,21 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 <img src="pictures/unbound-four.jpg" alt="Four players on four different maps in Unbound" width="100%">
 
 <p align="center"><i>One game in Unbound with everybody on their own map. You only see your own screen when you play, I put all four together here. All four ran on my PC, so it's not from a real online game between people.</i></p>
+
+**Unbound 8** is Unbound with up to eight players. It's a mode of its own, so the normal Unbound is still there for four.
+
+- The game itself only has room for four people in one place, so four is the most you can be on the same map. If a map is full you get one of your own instead, and you can go to the others as soon as somebody leaves.
+- Player 5 to 8 have their own colors: pink, orange, turquoise and white.
+- Everybody has one character, and all eight are in the same save.
+
+## Whose character is it
+
+Every character belongs to the player who made it, and the save remembers that no matter who hosts.
+
+- **With four players** everybody has their own column when you pick a character, so the top and the bottom one. Player 1 has the first column, player 2 the second and so on. That's the same in all modes. At the same PC it goes by which controller you have, so player 2 always has the second column.
+- **In Unbound 8** everybody has one place. The top row is player 1 to 4 and the bottom row is player 5 to 8.
+- Characters from older saves don't belong to anybody yet, so whoever picks one first gets it.
+- If all eight belong to other people, somebody new can't join that save.
 
 ## The GBAs
 
@@ -271,7 +286,7 @@ There is an "Options" button on the first page of the start screen. That's where
 I'd rather just tell you than have you find out yourself.
 
 - **The whole game from start to end.** Every dungeon and boss has been played by a test player that I built for it, and they all work. However that one cheats a bit, so obviously it's not the same as real people playing the whole game, and nobody has done that yet.
-- **Online between two PCs over the internet.** It has been tested a lot, but only with several copies on one PC.
+- **Online between two PCs over the internet.** It has been tested a lot, but only with several copies on one PC. The same goes for Unbound 8, no eight real people have played it yet.
 - **How hard the Endgame Dungeons are.** Only the test player has played them, so that's my best guess. The remaster's own models, maps and gear looks aren't on your disc either, so the new gear looks like gear from the original.
 - **New Game+ and the randomizer all the way through.** Only the test player has played them, so there might be something odd in there.
 - **Slower PCs.** 60 fps needs a bit more from your PC, and 120 a bit more than that. If it gets uneven, turn it down.
