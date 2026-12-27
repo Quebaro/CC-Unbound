@@ -24,7 +24,7 @@ You need your own disc image of the game. I don't supply the game or any of its 
 - **Widescreen, up to 8K and 30, 60 or 120 fps.**
 - **Bigger textures** made from your own disc, or your own texture pack.
 - **Short loading.** Going between places takes about 2 to 3 seconds on my PC, and most of that is the game's own fades.
-- **Mods**, with ten of them already in there. One of them adds thirteen harder dungeons and a tower for after the final boss.
+- **Mods**, with eleven of them already in there. One of them adds thirteen harder dungeons and a tower for after the final boss.
 - **It updates itself.** You just press "Update".
 
 What changed in each version is under [Releases](https://github.com/Quebaro/CC-Unbound/releases).
@@ -159,7 +159,7 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 
 Every mod is a folder in `mods`, next to the game, and you turn them on under Mods in Options. A mod can replace textures and files from the game, change how strong things are, and make things happen when something else does, like giving everyone gil when a boss dies.
 
-Ten of them come with the game, and they are all off until you turn them on.
+Eleven of them come with the game, and they are all off until you turn them on.
 
 <img src="pictures/endgame.jpg" alt="Endgame Dungeons" width="100%">
 
@@ -180,7 +180,7 @@ Ten of them come with the game, and they are all off until you turn them on.
 | <img src="pictures/frozen.jpg" alt="Frozen Sluice" width="100%"> | <img src="pictures/desert.jpg" alt="Moonlit Desert" width="100%"> |
 
 <details>
-<summary><b>The other nine</b></summary>
+<summary><b>The other ten</b></summary>
 
 - **Hard Mode**: monsters take more to beat and hit a lot harder.
 - **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
@@ -188,6 +188,7 @@ Ten of them come with the game, and they are all off until you turn them on.
 - **Big Heads**: for everybody, monsters too.
 - **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
 - **Night Mode**: dungeons are dark, and everybody carries their own light.
+- **Modern Light**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It needs a bit more from your graphics card, so if it gets slow turn it off.
 - **Color Clans**: every tribe wears its own color.
 - **Clean GBA**: the GBA screens without the jagged edges.
 - **Skins**: look like the people you meet on the way. There are 18 of them, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe.
@@ -199,7 +200,7 @@ Ten of them come with the game, and they are all off until you turn them on.
 
 **Making your own:** they are just text files, so open one, change a number and see what happens. How it all works is in `mods/READ ME.txt`, and you don't need to be able to program.
 
-**Online** everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Mode, Color Clans and Clean GBA you can turn on just for yourself.
+**Online** everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Mode, Modern Light, Color Clans and Clean GBA you can turn on just for yourself.
 
 ## Controls and options
 
