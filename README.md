@@ -101,9 +101,9 @@ Nobody can join after the game has started, so make sure everyone is in first. Y
 
 ## How it looks
 
-<img src="pictures/compare.jpg" alt="The same spot at the resolution of the GameCube and in 8K with bigger textures" width="100%">
+<img src="pictures/compare.jpg" alt="The same moment in 640x448 like on the GameCube and in 8K with bigger textures" width="100%">
 
-<p align="center"><i>Left is the resolution of the GameCube, right is 8K with bigger textures.</i></p>
+<p align="center"><i>Left is 640x448 like on the GameCube, right is 8K with bigger textures. I zoomed in on both so it's easier to see.</i></p>
 
 Both are the exact same moment in River Belle Path, and the bigger textures are made from my own disc. It's all up to you though, so you can also play it exactly like it was.
 
