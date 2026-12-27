@@ -58,7 +58,7 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 
 Some bridges and gates only open when something stands on a plate in the ground, and alone you would normally put the chalice on it. So here you can drop something heavy from your bag on it instead, like magicite, metal, a barrel of something to drink or an artifact. An apple is too light obviously. What lies on the ground also stays there now instead of disappearing after a few minutes. There's room for more than 100 things on a map, and only after that the oldest one goes. It's the same in Unbound.
 
-- Alone Mog still comes with you, he just doesn't have anything to carry.
+- Alone Mog still comes with you, he just doesn't have anything to carry. If you don't want him there at all, turn on Mogless and it's really just you.
 - Online everybody sees their own character on their own screen.
 - When you need to get through a miasma stream the host has the ring.
 
@@ -166,16 +166,17 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 <details>
 <summary><b>Show what you can change</b></summary>
 
-- **Artifact copies.** If someone takes the artifact you wanted after a boss, it's still there for you. So no more fighting over them.
-- **Shared storage.** A chest for the whole caravan where you can put items and gil for each other. Press L and R together on your GBA, in Tipa or on the world map. In Unbound it only works in Tipa.
-- **Mog helps.** If you're less than four in Original, Mog carries the chalice like he does in single player, so nobody has to be the one who's stuck with it. Press L and R together to call him.
-- **Mog casts with you.** In the original Mog only casts along every now and then. With this on he joins every spell and focus attack you do, like another player would. So Fire becomes Firaga, he makes it Gravity if you aim at something that flies and Holy if it's a ghost, and your focus attacks get an element. If he has the chalice he puts it down, casts and then picks it up again. Works alone in Original and Chaliceless, and together with Mog helps if you're two or three.
-- **Keep magicite.** Normally the magicite you picked up is gone when you leave a dungeon. With this on you keep it.
-- **Food lasts.** What you eat makes you stronger for 5 minutes, but in the US and European versions that's gone as soon as a new map loads. In the Japanese version it carries over. So with this on it does here too.
-- **Enemies by players.** Enemies get tougher the more of you there are, and only the players who are actually on that map count. So in Unbound it changes when somebody comes or leaves.
-- **New Game+.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
+- **Artifact Cloner.** If someone takes the artifact you wanted after a boss, it's still there for you. So no more fighting over them.
+- **Caravan Banker.** A chest for the whole caravan where you can put items and gil for each other. Press L and R together on your GBA, in Tipa or on the world map. In Unbound it only works in Tipa.
+- **Helper Mog.** If you're less than four in Original, Mog carries the chalice like he does in single player, so nobody has to be the one who's stuck with it. Press L and R together to call him.
+- **Mage Mog.** In the original Mog only casts along every now and then. With this on he joins every spell and focus attack you do, like another player would. So Fire becomes Firaga, he makes it Gravity if you aim at something that flies and Holy if it's a ghost, and your focus attacks get an element. If he has the chalice he puts it down, casts and then picks it up again. Works alone in Original and Chaliceless, and together with Helper Mog if you're two or three.
+- **Mogless.** When you play Chaliceless alone Mog stays at home. Then there's nobody to cast with, so instead you can fuse up to three magicite yourself in the command list, and you always have room for three. That way you can still make spells like Thundaga, and also Curaga, Clearaga, Graviga, Holyra and Slowga, which you normally need others for.
+- **Magicite Collector.** Normally the magicite you picked up is gone when you leave a dungeon. With this on you keep it.
+- **Food Glutton.** What you eat makes you stronger for 5 minutes, but in the US and European versions that's gone as soon as a new map loads. In the Japanese version it carries over. So with this on it does here too.
+- **Enemy Scaler.** Enemies get tougher the more of you there are, and only the players who are actually on that map count. So in Unbound it changes when somebody comes or leaves.
+- **New Game+ Veteran.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
 - **Randomizer.** Other things in the chests, and if you want to other artifacts after bosses and other elements in the miasma streams. You can always get through the streams, it never locks you out. Magicite stays where it is since you need it for some doors.
-- **Seed.** The code that decides what the randomizer does. Same seed, same game, so you can send it to a friend and get exactly the same thing.
+- **Randomizer Seed.** The code that decides what the randomizer does. Same seed, same game, so you can send it to a friend and get exactly the same thing.
 
 </details>
 
@@ -185,9 +186,9 @@ Every mod is a folder in `mods`, next to the game, and you turn them on under Mo
 
 Twelve of them come with the game, and they are all off until you turn them on.
 
-<img src="pictures/endgame.jpg" alt="Endgame Dungeons" width="100%">
+<img src="pictures/endgame.jpg" alt="Endgame Challenger" width="100%">
 
-**Endgame Dungeons** is for when you've beaten the final boss. The remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc. They have about one and a half times the monsters. The Tower has as many as I can fit, which is almost 200 on the biggest maps, and the original could only do 64. There's always a safe area where you come in though, so you don't get jumped right away. The normal dungeons keep the monsters they always had.
+**Endgame Challenger** is for when you've beaten the final boss. The remaster has thirteen hard dungeons, and this is my version of them with only what's on your own disc. They have about one and a half times the monsters. The Tower has as many as I can fit, which is almost 200 on the biggest maps, and the original could only do 64. There's always a safe area where you come in though, so you don't get jumped right away. The normal dungeons keep the monsters they always had.
 
 - It's the same maps and bosses in other colors, the land too, with more enemies that take more and hit harder.
 - Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire.
@@ -206,17 +207,17 @@ Twelve of them come with the game, and they are all off until you turn them on.
 <details>
 <summary><b>The other eleven</b></summary>
 
-- **Hard Mode**: monsters take more to beat and hit a lot harder.
-- **Cast Speed**: you choose how long you have to charge a spell. It goes from instant, so the ring is there right away, all the way to 3x slower if you want it harder. Instant makes the game a lot easier obviously, so that goes well with Hard Mode. You can do the same for focus attacks, but that one you change in the mod's rules.txt.
-- **Boss Jackpot**: beating a boss gives everybody 1000 gil and a design.
-- **Giant Monsters**: or tiny ones, if you change the number in it.
-- **Big Heads**: for everybody, monsters too.
-- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
-- **Night Mode**: dungeons are dark, and everybody carries their own light.
-- **Modern Light**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It needs a bit more from your graphics card, so if it gets slow turn it off.
-- **Color Clans**: every tribe wears its own color.
-- **Clean GBA**: the GBA screens without the jagged edges.
-- **Skins**: wear a suit or look like the people you meet on the way. Every tribe has two suits you can wear right away: Knight and Dark Knight for Clavat, Dragoon and Samurai for Lilty, Black Mage and White Mage for Yuke, Ninja and Corsair for Selkie. Then there are the people from the game. There are 18 of those, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe.
+- **Pain Seeker**: monsters take more to beat and hit a lot harder.
+- **Speed Caster**: you choose how long you have to charge a spell. It goes from instant, so the ring is there right away, all the way to 3x slower if you want it harder. Instant makes the game a lot easier obviously, so that goes well with Pain Seeker. You can do the same for focus attacks, but that one you change in the mod's rules.txt.
+- **Jackpot Hunter**: beating a boss gives everybody 1000 gil and a design.
+- **Monster Grower**: giant monsters, or tiny ones, if you change the number in it.
+- **Bighead**: big heads for everybody, monsters too.
+- **Monster Doubler**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
+- **Night Walker**: dungeons are dark, and everybody carries their own light.
+- **Light Modernizer**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It needs a bit more from your graphics card, so if it gets slow turn it off.
+- **Clan Painter**: every tribe wears its own color.
+- **GBA Polisher**: the GBA screens without the jagged edges.
+- **Skin Changer**: wear a suit or look like the people you meet on the way. Every tribe has two suits you can wear right away: Knight and Dark Knight for Clavat, Dragoon and Samurai for Lilty, Black Mage and White Mage for Yuke, Ninja and Corsair for Selkie. Then there are the people from the game. There are 18 of those, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe.
   - You unlock the people by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met.
   - Hold L and R together in your village or on the world map to pick one, and you wear it from the next map on.
   - It only changes how you look, not your stats or weapons. The small face next to your hearts and the character screens still show your own look.
@@ -225,7 +226,7 @@ Twelve of them come with the game, and they are all off until you turn them on.
 
 **Making your own:** they are just text files, so open one, change a number and see what happens. How it all works is in `mods/READ ME.txt`, and you don't need to be able to program.
 
-**Online** everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Mode, Modern Light, Color Clans and Clean GBA you can turn on just for yourself.
+**Online** everybody needs the same mods. If you don't have them it tells you, instead of just breaking. The ones that only change how it looks don't count, so Night Walker, Light Modernizer, Clan Painter and GBA Polisher you can turn on just for yourself.
 
 ## Controls and options
 
@@ -290,7 +291,7 @@ I'd rather just tell you than have you find out yourself.
 
 - **The whole game from start to end.** Every dungeon and boss has been played by a test player that I built for it, and they all work. However that one cheats a bit, so obviously it's not the same as real people playing the whole game, and nobody has done that yet.
 - **Online between two PCs over the internet.** It has been tested a lot, but only with several copies on one PC. The same goes for Unbound 8, no eight real people have played it yet.
-- **How hard the Endgame Dungeons are.** Only the test player has played them, so that's my best guess. The remaster's own models, maps and gear looks aren't on your disc either, so the new gear looks like gear from the original.
+- **How hard the hard dungeons are.** Only the test player has played them, so that's my best guess. The remaster's own models, maps and gear looks aren't on your disc either, so the new gear looks like gear from the original.
 - **New Game+ and the randomizer all the way through.** Only the test player has played them, so there might be something odd in there.
 - **Slower PCs.** 60 fps needs a bit more from your PC, and 120 a bit more than that. If it gets uneven, turn it down.
 - **Saves from a real GameCube or from Dolphin.** I've only tried it with saves I made myself, so keep a backup of yours.
