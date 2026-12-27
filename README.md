@@ -223,7 +223,7 @@ With the GBAs you play on GBA buttons instead:
 - **F1 to F4** choose which player the keyboard controls. Every controller you plug in is a player as well.
 - **Tab** changes the size of the GBAs. Without GBAs it makes room for the side panels instead, or takes them away again.
 - **F5** switches between widescreen and 4:3, just not online.
-- **F11** is full screen.
+- **F11** is full screen. If you have an ultrawide and don't want the game to take all of it, set "Full screen" to 21:9, 16:9 or 4:3 on the start screen. Then the window itself only gets that big, in the middle of your screen.
 
 </details>
 
