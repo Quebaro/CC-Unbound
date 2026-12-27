@@ -174,7 +174,7 @@ These are under "Gameplay" in Options. Everything is off from the start, so if y
 - **Magicite Collector.** Normally the magicite you picked up is gone when you leave a dungeon. With this on you keep it.
 - **Food Glutton.** What you eat makes you stronger for 5 minutes, but in the US and European versions that's gone as soon as a new map loads. In the Japanese version it carries over. So with this on it does here too.
 - **Enemy Scaler.** Enemies get tougher the more of you there are, and only the players who are actually on that map count. So in Unbound it changes when somebody comes or leaves.
-- **New Game+ Veteran.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
+- **New Game+.** When you've finished the game, press A at The End. Then you start over in the first year with everything you have, and the enemies are stronger each time. Dungeons also keep getting harder after the third time.
 - **Randomizer.** Other things in the chests, and if you want to other artifacts after bosses and other elements in the miasma streams. You can always get through the streams, it never locks you out. Magicite stays where it is since you need it for some doors.
 - **Randomizer Seed.** The code that decides what the randomizer does. Same seed, same game, so you can send it to a friend and get exactly the same thing.
 
@@ -212,7 +212,7 @@ Twelve of them come with the game, and they are all off until you turn them on.
 - **Jackpot Hunter**: beating a boss gives everybody 1000 gil and a design.
 - **Monster Grower**: giant monsters, or tiny ones, if you change the number in it.
 - **Bighead**: big heads for everybody, monsters too.
-- **Monster Doubler**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
+- **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
 - **Night Walker**: dungeons are dark, and everybody carries their own light.
 - **Light Modernizer**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It needs a bit more from your graphics card, so if it gets slow turn it off.
 - **Clan Painter**: every tribe wears its own color.
