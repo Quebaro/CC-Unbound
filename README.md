@@ -255,7 +255,7 @@ I'd rather just tell you than have you find out yourself.
 - **Slower PCs.** 60 fps needs a bit more from your PC, and 120 a bit more than that. If it gets uneven, turn it down.
 - **Saves from a real GameCube or an emulator.** Keep a backup if you try one.
 
-If something breaks there is a `log.txt` next to the game. Send that along when you tell me what happened.
+If something breaks, tell me under [Issues](https://github.com/Quebaro/CC-Unbound/issues) here on GitHub. Write what you were doing, which mode you played and if it was online, and add the `log.txt` that's next to the game. If it was online, the `log.txt` from the others helps too.
 
 ## Updates and saves
 
