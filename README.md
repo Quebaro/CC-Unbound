@@ -191,8 +191,8 @@ Eleven of them come with the game, and they are all off until you turn them on.
 - **Modern Light**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It needs a bit more from your graphics card, so if it gets slow turn it off.
 - **Color Clans**: every tribe wears its own color.
 - **Clean GBA**: the GBA screens without the jagged edges.
-- **Skins**: look like the people you meet on the way. There are 18 of them, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe.
-  - You unlock them by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met.
+- **Skins**: wear a suit or look like the people you meet on the way. Every tribe has two suits you can wear right away: Knight and Dark Knight for Clavat, Dragoon and Samurai for Lilty, Black Mage and White Mage for Yuke, Ninja and Corsair for Selkie. Then there are the people from the game. There are 18 of those, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe.
+  - You unlock the people by meeting them, so for caravans you have to run into them on the road. If you've already played for a while it looks in your diary to see which caravans you've met.
   - Hold L and R together in your village or on the world map to pick one, and you wear it from the next map on.
   - It only changes how you look, not your stats or weapons. The small face next to your hearts and the character screens still show your own look.
 
