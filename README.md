@@ -20,7 +20,7 @@ You need your own disc image of the game. I don't supply the game or any of its 
 
 - **Built in GBAs**, so nobody needs a GBA and a cable anymore.
 - **Up to four players**, at the same PC or online. For online you just send your friends a code.
-- **Three modes.** Original is the original game untouched, Chaliceless is without the chalice, and in Unbound everyone can be on different maps.
+- **Three modes.** Original is the original game mode untouched, Chaliceless is without the chalice, and in Unbound everyone can be on different maps.
 - **Widescreen, up to 8K and 30, 60 or 120 fps.**
 - **Bigger textures** made from your own disc, or your own texture pack.
 - **Short loading.** Going between places takes about 2 to 3 seconds on my PC, and most of that is the game's own fades.
@@ -50,7 +50,7 @@ The start screen uses the actual GBA menu textures from the game, and it reads t
 
 <img src="pictures/original.jpg" alt="Original" width="100%">
 
-**Original** is the original game untouched. So it's the same dungeons, enemies, story and rules as on the GameCube, and you have to stay together and carry the chalice. Nothing in how it plays is changed unless you turn something on yourself. You can play it alone, with up to four people at the same PC, or online.
+**Original** is the original game mode untouched. So it's the same dungeons, enemies, story and rules as on the GameCube, and you have to stay together and carry the chalice. Nothing in how it plays is changed unless you turn something on yourself. You can play it alone, with up to four people at the same PC, or online.
 
 <img src="pictures/chaliceless.jpg" alt="Chaliceless" width="100%">
 
@@ -134,7 +134,7 @@ It holds 120 fps at 8K on my RTX 3060 Ti in the places I measured. If your card 
 
 ## Changing how the game plays
 
-These are under "Gameplay" in Options. Everything is off from the start, so if you just want the original game untouched you don't have to do anything. Online it's the host's choice that counts for everybody.
+These are under "Gameplay" in Options. Everything is off from the start, so if you just want the original game mode untouched you don't have to do anything. Online it's the host's choice that counts for everybody.
 
 <details>
 <summary><b>Show what you can change</b></summary>
