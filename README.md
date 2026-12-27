@@ -169,7 +169,9 @@ Ten of them come with the game, and they are all off until you turn them on.
 - Each one has its own thing to prepare for, like hits that stop you or enemies that don't care about fire.
 - The bosses give new weapons, armor and materials.
 - When you've beaten all thirteen you can go into **The Tower**, where you play all of them again in a row without a stop, with other monsters in them. It's very long, so the game warns you before you go in. You can leave, but then you have to start over from the first dungeon the next time, and it's the same if you lose.
-- Hold L and R together in your village or on the world map to turn them on. New Game+ is in the same list, so you can start over before the dungeons, before the tower or after it. What you've opened stays open.
+- After The End you can go home, and then your **endgame year** starts. The hard dungeons are on the world map now, so you just go there like you always do, in any order you want. When you've beaten all thirteen, Mount Vellenge turns into The Tower.
+- If you want the original dungeon back for a bit, hold L and R together in your village or on the world map and turn the hard one off. You can also start the endgame year there if you finished the game before I made this.
+- New Game+ is in the same list, so you can start over before the dungeons, before the tower or after it. That ends the endgame year, however what you've opened stays open.
 
 | Falling Leaves Path | Rainy Ruins |
 |:---:|:---:|
