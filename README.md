@@ -96,7 +96,7 @@ Every character belongs to the player who made it, and the save remembers that n
 
 The original needed a real GBA for every player, and that's probably the reason most people never got to play this properly. Here they're built in. They show up below the game and never cover the game screen. At the same PC you see everyone's GBA, online you only see your own.
 
-You can't play with others without the GBAs ticked on the start screen, since the game needs them. Alone you can play with or without.
+You can't play with others without the GBAs ticked on the start screen, since the game needs them. Alone you can play with or without. If you have it on it's like a second screen, so it shows your map, your stats, the bonus goal and the radar. What the radar shows depends on how you painted Mog, just like on the GameCube. The menus are still on the big screen when you're alone, and Tab hides the GBA.
 
 ## Playing online
 
@@ -215,7 +215,7 @@ Twelve of them come with the game, and they are all off until you turn them on.
 - **Bighead**: big heads for everybody, monsters too.
 - **Monster Rush**: twice as many monsters. The game can only have 64 on a map though, so on maps that are already full the rest come later, when you've beaten others.
 - **Night Walker**: dungeons are dark, and everybody carries their own light.
-- **Light Modernizer**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It needs a bit more from your graphics card, so if it gets slow turn it off.
+- **Light Modernizer**: in the original the shine on metal is a small picture that hangs on the camera, so it looks the same wherever you stand. With this one it comes from where the light really is and picks up what's around it. Spells, lamps and the chalice also light up the ground now, and corners get darker. You can turn each of the three parts off or make it stronger. It's still a work in progress, so it doesn't look right everywhere yet. It needs a bit more from your graphics card, so if it gets slow turn it off.
 - **Clan Painter**: every tribe wears its own color.
 - **GBA Polisher**: the GBA screens without the jagged edges.
 - **Skin Changer**: wear a suit or look like the people you meet on the way. Every tribe has two suits you can wear right away: Knight and Dark Knight for Clavat, Dragoon and Samurai for Lilty, Black Mage and White Mage for Yuke, Ninja and Corsair for Selkie. Then there are the people from the game. There are 18 of those, like Sol Racht, the Black Knight, Fiona, Amidatty and Bal Dat, and you can only wear those from your own tribe.
@@ -302,7 +302,7 @@ If something breaks, tell me under [Issues](https://github.com/Quebaro/CC-Unboun
 
 ## Updates and saves
 
-When there is a new version the game gets it by itself, and you get a button on the start screen that says "Update". Press it and the game restarts with the new version. Your saves and settings stay as they are.
+When there is a new version the game gets it by itself, and you get a button on the start screen that says "Update". Press it and the game restarts with the newest version, no matter how many you've missed. Your saves and settings stay as they are.
 
 Your saves are in the `saves` folder where you installed the game. If you uninstall the game they are left there, so you don't lose anything.
 
